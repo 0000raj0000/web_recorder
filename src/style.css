@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&family=Playwrite+FR+Trad+Guides&display=swap');
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Playwrite FR Trad Guides";
+  font-weight: 400;
+  font-style: normal;
+}
+
+@theme{
+  --color-primary-black: #161616;
+  --color-primary-purple: #8a2be2;
+  --color-primary-white: rgba(244, 246, 252, 1);
+  --font-primary-heading:  "Climate Crisis", sans-serif;
+  --font-primary-text: "Playwrite FR Trad Guides", cursive;
+}
+
+.counterDiv{
+  @apply relative overflow-hidden h-full aspect-9/16 border-2 rounded-2xl shadow-[0px_0px_6px_4px_rgba(200,200,200,0.2)_inset] border-primary-white flex flex-col items-center justify-between py-10
+}
+
+.counterHead{
+  @apply text-primary-white focus:outline-0 -rotate-5 font-bold font-primary-text
+}
+
+.counterNumber{
+  @apply text-primary-white font-primary-heading text-[5em] text-nowrap
+}
+
+.counterButtonGroup{
+  @apply w-full h-auto px-4 gap-4 flex flex-col
+}
+
+.counterDecrementButton{
+  @apply hover:bg-primary-purple transition-colors w-full rounded-full text-primary-white uppercase text-lg cursor-pointer hover:border-2 hover:border-primary-purple border-primary-white box-border border-2
+}
+
+.counterCloseButton{
+  @apply hover:bg-red-500 transition-colors w-full rounded-full text-primary-white uppercase text-lg cursor-pointer hover:border-2 hover:border-red-500 border-primary-white box-border border-2
+}
+
+.modal{
+  @apply absolute z-1000 h-screen w-screen bg-primary-black/90 backdrop:blur-3xl hidden justify-center items-center
+}

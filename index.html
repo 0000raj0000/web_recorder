@@ -1,0 +1,36 @@
+<!-- 1. New recorder adding functionality -->
+<!-- 2. decreasing the counter functionality -->
+<!-- 3. deleting the counter functionality -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WEB RECORDER</title>
+  </head>
+  <body>
+    <div id="app" class="h-screen w-screen bg-primary-black flex flex-col items-center justify-between">
+
+      <div class="modal" id="modal"></div>
+
+      <h1 class="mx-auto text-primary-white font-primary-heading py-4 text-4xl w-fit">RECORDER</h1>
+
+      <div class="flex-1 flex *:shrink-0 overflow-x-scroll scrollbar-none py-10 max-w-5xl justify-start gap-10" id="counterDisplay">
+      
+        <!-- <div class="counterDiv" id="counter1">
+          <h2 class="counterHead">Flipkart entries</h2>
+          <div class="counterNumber">54</div>
+          <div class="counterButtonGroup">
+            <button class="counterDecrementButton">-1</button>
+            <button class="counterCloseButton">close</button>
+          </div>
+        </div> -->
+
+      </div>
+
+      <button class="mx-auto w-fit px-100 my-10 bg-primary-purple text-primary-white text-2xl font-bold py-2 rounded-full cursor-pointer border-4 border-primary-white box-border" id="newCounter">+</button>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
